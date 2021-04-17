@@ -1,3 +1,3 @@
 Welcome to the Looper wiki!
 
-[Description du projet](https://github.com/thomasmong/Looper/wiki/Looper Pad)
+[Description du projet](https://github.com/thomasmong/Looper/wiki/Looper---Pad)
