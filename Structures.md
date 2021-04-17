@@ -23,4 +23,6 @@ struct Sample{
 	uint32_t numsamples; //nombre d'échantillons  
 };
 ```
-Je voulais, à la base, définir cette structure dans le `main.h` mais je recevais un message d'erreur expliquant que le type `FIL` n'était pas reconnu, bien que le header le définissant (`ff.h`) soit inclus.
+Je voulais, à la base, définir cette structure dans le `main.h` mais je recevais un message d'erreur expliquant que le type `FIL` n'était pas reconnu, bien que le header le définissant (`ff.h`) soit inclus.  
+
+Le type `FIL` permet de caractériser le fichier sur lequel on va écrire les données du sample. Il est utile pour les fonctions d'écriture/lecture fournies par la bibliothèque. Son stockage est nécessaire puisque l'on ne peut pas écrire d'un seul coup les données du fichier ; on va faire appel plusieurs fois à la fonction d'écriture.
