@@ -15,4 +15,8 @@ J'utilise le format WAVE pour plusieurs raisons :
 
 Un inconvénient serait possiblement la taille du fichier créé pour avoir une bonne qualité audio, mais la carte SD que je possède a une capacité de 32 Go donc ce n'est clairement pas un problème.  
 
-En argument de ces fonctions, j'utilise un pointeur vers la structure [Sample](https://github.com/thomasmong/Looper/wiki/Structures#sample), ce qui me permet de pouvoir gérer plusieurs enregistrements et fichiers à la fois.
+En argument de ces fonctions, j'utilise un pointeur vers la structure [Sample](https://github.com/thomasmong/Looper/wiki/Structures#sample), ce qui me permet de pouvoir gérer plusieurs enregistrements et fichiers à la fois.  
+
+# Métronome
+Puisque le but principal de ce projet est de pouvoir faire de la musique, j'ai pensé intéressant de mettre à disposition un métronome donc on peut faire varier le rythme à partir d'un potentiomètre. Par chance, il y en a deux sur la carte, le premier étant réservé au réglage du volume de sortie. Pour faciliter la mise en place des enregistrements pour constituer le son, un enregistrement commence au début d'une mesure. L'utilisateur doit donc appuyer sur le bouton d'enregistrement juste avant le début de la mesure. Cela permettra d'obtenir une boucle qui ne se décalera jamais dans le temps.  
+Je créé donc une tâche dont le temps d'attente dépend d'une variable globale commandée par le potentiomètre droit.
