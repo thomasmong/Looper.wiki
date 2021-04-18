@@ -13,5 +13,6 @@ J'utilise le format WAVE pour plusieurs raisons :
 - facilité de création et de lecture  
 - lisible sur tous les supports
 
-Un inconvénient serait possiblement la taille du fichier créé pour avoir une bonne qualité audio, mais la carte SD que je possède a une capacité de 32 Go donc ce n'est clairement pas un problème.
+Un inconvénient serait possiblement la taille du fichier créé pour avoir une bonne qualité audio, mais la carte SD que je possède a une capacité de 32 Go donc ce n'est clairement pas un problème.  
 
+En argument de ces fonctions, j'utilise un pointeur vers la structure [Sample](https://github.com/thomasmong/Looper/wiki/Structures#sample), ce qui me permet de pouvoir gérer plusieurs enregistrements et fichiers à la fois.
