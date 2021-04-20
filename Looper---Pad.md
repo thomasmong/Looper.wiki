@@ -4,5 +4,5 @@ Par ailleurs, le son d'entrée doit continuellement être redirigé vers la sort
 Cela permet de créer une base musicale à partir de sons enregistrés et de pouvoir jouer dessus tel un accompagnement
 
 # Hardware
-On utilise la carte STM32f746G-DISCO qui possède une entrée et une sortie audio jack 3.5 et un écran tactile.
+On utilise la carte STM32f746G-DISCO qui possède une entrée et une sortie audio jack 3.5 et un écran tactile. On utilise par ailleurs le lecteur de carte micro SD pour stocker les sons. 
 à compléter...
