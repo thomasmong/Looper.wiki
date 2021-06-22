@@ -36,3 +36,4 @@ Je définis ensuite les _slots_ qui sont les emplacements de l'écran sur lesque
 - une longueur de côté
 
 Cela permettra d'afficher des informations directement à l'emplacement souhaité et de pouvoir effectuer les opérations d'enregistrement à partir de la structure du sample.  
+![Slots](https://github.com/thomasmong/Looper/blob/main/slots.jpg)
