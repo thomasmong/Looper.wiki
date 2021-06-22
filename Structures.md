@@ -10,7 +10,7 @@ On associe à un sample :
 - un nombre de canaux
 - un nombre d'échantillons
 
-Certains diront que Sample veut déjà dire échantillon, et que ce nom n'est pas adapté pour un enregistrement (qui est composé d'échantillons). J'ai préféré garder le terme Sample qui est un cours enregistrement d'une musique utilisé dans une autre (utilisé par les Daft Punk et pleins d'autres artistes) dans le domaine musical, car c'est plus parlant pour moi.  
+Certains diront que Sample veut déjà dire échantillon, et que ce nom n'est pas adapté pour un enregistrement (qui est composé d'échantillons). J'ai préféré garder le terme Sample qui est un court enregistrement d'une musique utilisé dans une autre (utilisé par les Daft Punk et pleins d'autres artistes) dans le domaine musical, car c'est plus parlant pour moi.  
 Je définis cette structure dans le fatfs.h de la manière suivante :  
 ```
 typedef struct Sample Sample;
@@ -25,4 +25,15 @@ struct Sample{
 ```
 Je voulais, à la base, définir cette structure dans le `main.h` mais je recevais un message d'erreur expliquant que le type `FIL` n'était pas reconnu, bien que le header le définissant (`ff.h`) soit inclus.  
 
-Le type `FIL` permet de caractériser le fichier sur lequel on va écrire les données du sample. Il est utile pour les fonctions d'écriture/lecture fournies par la bibliothèque. Son stockage est nécessaire puisque l'on ne peut pas écrire d'un seul coup les données du fichier ; on va faire appel plusieurs fois à la fonction d'écriture.
+Le type `FIL` permet de caractériser le fichier sur lequel on va écrire les données du sample. Il est utile pour les fonctions d'écriture/lecture fournies par la bibliothèque. Son stockage est nécessaire puisque l'on ne peut pas écrire d'un seul coup les données du fichier ; on va faire appel plusieurs fois à la fonction d'écriture.  
+
+# Slot
+Je définis ensuite les _slots_ qui sont les emplacements de l'écran sur lesquels l'utilisateur va gérer les enregistrements. On associe à un slot :  
+- un numéro
+- un sample
+- une abscisse de coin haut gauche
+- une ordonnée de coin haut gauche
+- une longueur de côté
+
+Cela permettra d'afficher des informations directement à l'emplacement souhaité et de pouvoir effectuer les opérations d'enregistrement à partir de la structure du sample.  
+![](C:\Users\Thomas\Desktop\IMG_20210622_104530.jpg)
